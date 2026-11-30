@@ -1,0 +1,1489 @@
+{
+  "weddings": [
+    {
+      "id": "1",
+      "coupleNames": "adjajd & ndanjdj",
+      "weddingDate": "2026-12-08",
+      "weddingType": "Inter-religion",
+      "location": "Kochi",
+      "budget": 100000,
+      "guestCount": 350
+    }
+  ],
+  "ceremonies": [
+    {
+      "name": "adubahifbhj",
+      "type": "Sangeet",
+      "date": "2026-10-16",
+      "time": "23:44",
+      "location": "affef",
+      "description": "afefaefef",
+      "status": "Planned",
+      "id": 1
+    },
+    {
+      "name": "aufhuefhuehf",
+      "type": "Engagement",
+      "date": "2026-10-16",
+      "time": "11:33",
+      "location": "faefefefe",
+      "description": "fefefefeafef",
+      "status": "In Progress",
+      "id": 2
+    },
+    {
+      "name": "madhuravepp",
+      "type": "Other",
+      "date": "2026-10-16",
+      "time": "13:45",
+      "location": "Kochi",
+      "description": "o;hoihiuhuhuh",
+      "status": "Completed",
+      "id": 3
+    },
+    {
+      "id": "2",
+      "name": "Mehndi Ceremony",
+      "type": "Pre-Wedding",
+      "date": "2026-12-05",
+      "time": "4:00 PM",
+      "location": "Rose Garden",
+      "description": "An intimate Mehndi celebration with family, friends, music and traditional decorations.",
+      "status": "Completed"
+    },
+    {
+      "id": "3",
+      "name": "Haldi Ceremony",
+      "type": "Pre-Wedding",
+      "date": "2026-12-06",
+      "time": "10:00 AM",
+      "location": "Family Residence",
+      "description": "A traditional Haldi ceremony filled with family rituals, flowers and joyful celebrations.",
+      "status": "In Progress"
+    },
+    {
+      "id": "4",
+      "name": "Wedding Ceremony",
+      "type": "Wedding",
+      "date": "2026-12-07",
+      "time": "10:30 AM",
+      "location": "Grand Palace Hall",
+      "description": "The main wedding ceremony where the couple begins their new journey together.",
+      "status": "Planned"
+    },
+    {
+      "name": "haldi",
+      "type": "Haldi",
+      "date": "2026-10-23",
+      "time": "12:16",
+      "location": "thrissur",
+      "description": "haldi",
+      "status": "In Progress",
+      "id": "eWEhe-s"
+    }
+  ],
+  "budgetCategories": [
+    {
+      "name": "Catering",
+      "plannedAmount": 1000000,
+      "id": 1
+    },
+    {
+      "name": "Wedding",
+      "plannedAmount": 80000,
+      "id": 2
+    },
+    {
+      "name": "Dance show",
+      "plannedAmount": 200000,
+      "id": 3
+    },
+    {
+      "name": "cake cutting",
+      "plannedAmount": 200000,
+      "id": 4
+    }
+  ],
+  "expenses": [
+    {
+      "title": "Food",
+      "category": "Catering",
+      "amount": 50000,
+      "date": "2026-10-16",
+      "description": "adda",
+      "id": 1
+    },
+    {
+      "title": "Hall",
+      "category": "Wedding",
+      "amount": 10000,
+      "date": "2026-10-16",
+      "description": "andndnadnidina",
+      "id": 2
+    },
+    {
+      "title": "dance show",
+      "category": "Dance show",
+      "amount": 4000,
+      "date": "2026-10-21",
+      "description": "daddadad",
+      "id": 3
+    },
+    {
+      "title": "cake cutting",
+      "category": "cake cutting",
+      "amount": 5000,
+      "date": "2026-10-23",
+      "description": "cake",
+      "id": 4
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Finalize wedding venue",
+      "description": "Confirm the venue booking and payment",
+      "category": "Venue",
+      "priority": "High",
+      "status": "Completed",
+      "dueDate": "2026-11-01"
+    },
+    {
+      "id": "2",
+      "title": "Select wedding outfits",
+      "description": "Finalize outfits for the wedding ceremony",
+      "category": "Outfits",
+      "priority": "Medium",
+      "status": "Completed",
+      "dueDate": "2026-11-05"
+    },
+    {
+      "id": "3",
+      "title": "Confirm catering menu",
+      "description": "Discuss the menu with the catering team",
+      "category": "Food",
+      "priority": "High",
+      "status": "In Progress",
+      "dueDate": "2026-11-08"
+    },
+    {
+      "title": "noah",
+      "description": "nothing",
+      "category": "General",
+      "priority": "Medium",
+      "status": "Pending",
+      "dueDate": "2026-10-21",
+      "id": "wBJS59j"
+    },
+    {
+      "title": "Pappense",
+      "description": "Every one is invited",
+      "category": "Invitations",
+      "priority": "High",
+      "status": "In Progress",
+      "dueDate": "2026-11-11",
+      "id": "fI_YgLW"
+    },
+    {
+      "title": "Dynamite",
+      "description": "welcome all",
+      "category": "Transport",
+      "priority": "High",
+      "status": "Pending",
+      "dueDate": "2026-11-11",
+      "id": "vAq7ygM"
+    },
+    {
+      "title": "Gladiator",
+      "description": "Nothing",
+      "category": "Photography",
+      "priority": "Medium",
+      "status": "In Progress",
+      "dueDate": "2015-02-11",
+      "id": "iQZW2Wb"
+    },
+    {
+      "title": "Kinght rider",
+      "description": "Night party",
+      "category": "Venue",
+      "priority": "Medium",
+      "status": "Pending",
+      "dueDate": "2026-12-11",
+      "id": "ICqa7JM"
+    },
+    {
+      "title": "Nike",
+      "description": "Fashion outlet",
+      "category": "Outfits",
+      "priority": "Medium",
+      "status": "In Progress",
+      "dueDate": "2020-02-11",
+      "id": "uTDnZLw"
+    },
+    {
+      "title": "Notim",
+      "description": "asf",
+      "category": "Ceremony",
+      "priority": "Low",
+      "status": "In Progress",
+      "dueDate": "2026-11-11",
+      "id": "H__b2NB"
+    },
+    {
+      "title": "asad",
+      "description": "edding",
+      "category": "Guests",
+      "priority": "Medium",
+      "status": "Pending",
+      "dueDate": "2025-11-11",
+      "id": "B0a3cqa"
+    }
+  ],
+  "guests": [
+    {
+      "id": "1",
+      "name": "Arjun Menon",
+      "email": "arjun@example.com",
+      "phone": "9876543210",
+      "group": "Family",
+      "side": "Bride",
+      "plusOne": false,
+      "invitationStatus": "Sent",
+      "rsvpStatus": "Pending",
+      "notes": "Vegetarian meal"
+    },
+    {
+      "id": "2",
+      "name": "Priya Nair",
+      "email": "priya@example.com",
+      "phone": "9876543211",
+      "group": "Friends",
+      "side": "Groom",
+      "plusOne": true,
+      "invitationStatus": "Sent",
+      "rsvpStatus": "Pending",
+      "notes": ""
+    },
+    {
+      "id": "3",
+      "name": "Rahul Thomas",
+      "email": "rahul@example.com",
+      "phone": "9876543212",
+      "group": "Colleagues",
+      "side": "Bride",
+      "plusOne": false,
+      "invitationStatus": "Not Sent",
+      "rsvpStatus": "Declined",
+      "notes": ""
+    },
+    {
+      "name": "hudhuahdiu",
+      "email": "aijfijdij@mail.com",
+      "phone": "78217327487",
+      "group": "Family",
+      "side": "Both",
+      "plusOne": true,
+      "invitationStatus": "Sent",
+      "rsvpStatus": "Confirmed",
+      "notes": "",
+      "id": "rVJOuDr"
+    },
+    {
+      "name": "Neymar",
+      "email": "guest@gmail.com",
+      "phone": "1233556",
+      "group": "Family",
+      "side": "Both",
+      "plusOne": true,
+      "invitationStatus": "Sent",
+      "rsvpStatus": "Confirmed",
+      "notes": "Non Veg meals",
+      "id": "WKqDHO7"
+    },
+    {
+      "name": "Nakarta",
+      "email": "nakarta@gmail.com",
+      "phone": "12334512345",
+      "group": "Colleagues",
+      "side": "Groom",
+      "plusOne": true,
+      "invitationStatus": "Sent",
+      "rsvpStatus": "Confirmed",
+      "notes": "Non veg",
+      "id": "FakMjid"
+    },
+    {
+      "name": "Roberto carlos",
+      "email": "carlos@gmail.com",
+      "phone": "1233455677",
+      "group": "Colleagues",
+      "side": "Groom",
+      "plusOne": true,
+      "invitationStatus": "Sent",
+      "rsvpStatus": "Confirmed",
+      "notes": "Veg",
+      "id": "ySf8GKP"
+    },
+    {
+      "name": "Messi",
+      "email": "andrewjo244@gmail.com",
+      "phone": "12344566",
+      "group": "Friends",
+      "side": "Groom",
+      "plusOne": false,
+      "invitationStatus": "Sent",
+      "rsvpStatus": "Confirmed",
+      "notes": "",
+      "id": "tL4tP4u"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "1",
+      "name": "Rosewood Convention Centre",
+      "category": "Venue",
+      "contactPerson": "Anil Kumar",
+      "phone": "9876543210",
+      "email": "venue@example.com",
+      "quotedPrice": 200000,
+      "advancePaid": 50000,
+      "bookingStatus": "Booked",
+      "paymentStatus": "Advance Paid",
+      "notes": "Main wedding venue"
+    },
+    {
+      "id": "2",
+      "name": "Golden Plate Catering",
+      "category": "Catering",
+      "contactPerson": "Meera Thomas",
+      "phone": "9876543211",
+      "email": "catering@example.com",
+      "quotedPrice": 150000,
+      "advancePaid": 30000,
+      "bookingStatus": "Contacted",
+      "paymentStatus": "Advance Paid",
+      "notes": "Vegetarian and non-vegetarian menus"
+    },
+    {
+      "id": "3",
+      "name": "Everlasting Moments",
+      "category": "Photography",
+      "contactPerson": "Rahul Menon",
+      "phone": "9876543212",
+      "email": "photo@example.com",
+      "quotedPrice": 80000,
+      "advancePaid": 0,
+      "bookingStatus": "Pending",
+      "paymentStatus": "Unpaid",
+      "notes": "Photography and videography"
+    },
+    {
+      "name": "Andrew Joseph",
+      "category": "Catering",
+      "contactPerson": "Andrew Joseph",
+      "phone": "8217333",
+      "email": "andrewjo244@gmail.com",
+      "quotedPrice": 80000,
+      "advancePaid": 4999.91,
+      "bookingStatus": "Booked",
+      "paymentStatus": "Advance Paid",
+      "notes": "amkdmkd",
+      "id": "PH_VDpt"
+    },
+    {
+      "name": "duahduahud",
+      "category": "Outfits",
+      "contactPerson": "7827273",
+      "phone": "2739172",
+      "email": "jdoajodaj@da.com",
+      "quotedPrice": 26621,
+      "advancePaid": 2131,
+      "bookingStatus": "Booked",
+      "paymentStatus": "Advance Paid",
+      "notes": "iudaidaidya",
+      "id": "j0atwD0"
+    }
+  ],
+  "outfits": [
+    {
+      "id": "1",
+      "name": "Traditional Bridal Lehenga",
+      "category": "Bridal",
+      "ceremony": "Wedding Ceremony",
+      "shoppingStatus": "Purchased",
+      "price": 45000,
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8",
+      "store": "Royal Bridal Boutique",
+      "notes": "Red bridal lehenga with gold embroidery."
+    },
+    {
+      "id": "2",
+      "name": "Engagement Saree",
+      "category": "Bridal",
+      "ceremony": "Engagement",
+      "shoppingStatus": "Ordered",
+      "price": 18000,
+      "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c",
+      "store": "Elegant Silks",
+      "notes": "Pastel pink silk saree."
+    },
+    {
+      "id": "3",
+      "name": "Reception Gown",
+      "category": "Bridal",
+      "ceremony": "Reception",
+      "shoppingStatus": "To Buy",
+      "price": 28000,
+      "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae",
+      "store": "Grace Bridal Studio",
+      "notes": "Elegant embellished evening gown."
+    },
+    {
+      "id": "4",
+      "name": "Traditional Kerala Bridal Saree",
+      "category": "Bridal",
+      "ceremony": "Wedding Ceremony",
+      "shoppingStatus": "To Buy",
+      "price": 22000,
+      "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb",
+      "store": "Kerala Silk House",
+      "notes": "Cream saree with a traditional gold border."
+    },
+    {
+      "id": "5",
+      "name": "Haldi Ceremony Outfit",
+      "category": "Bridal",
+      "ceremony": "Haldi",
+      "shoppingStatus": "Ordered",
+      "price": 8500,
+      "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1",
+      "store": "Blossom Ethnic Wear",
+      "notes": "Yellow floral outfit for the haldi ceremony."
+    },
+    {
+      "id": "6",
+      "name": "Pastel Bridesmaid Lehenga",
+      "category": "Bridesmaid",
+      "ceremony": "Wedding Ceremony",
+      "shoppingStatus": "Purchased",
+      "price": 12000,
+      "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c",
+      "store": "Pastel Fashion House",
+      "notes": "Pastel green lehenga with delicate embroidery."
+    },
+    {
+      "id": "7",
+      "name": "Floral Bridesmaid Dress",
+      "category": "Bridesmaid",
+      "ceremony": "Haldi",
+      "shoppingStatus": "To Buy",
+      "price": 4500,
+      "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c",
+      "store": "Floral Trends",
+      "notes": "Light floral dress suitable for a daytime ceremony."
+    },
+    {
+      "id": "8",
+      "name": "Bridesmaid Silk Saree",
+      "category": "Bridesmaid",
+      "ceremony": "Engagement",
+      "shoppingStatus": "Ordered",
+      "price": 7500,
+      "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c",
+      "store": "Elegant Silks",
+      "notes": "Lavender silk saree with a matching blouse."
+    },
+    {
+      "id": "9",
+      "name": "Bridesmaid Anarkali Suit",
+      "category": "Bridesmaid",
+      "ceremony": "Reception",
+      "shoppingStatus": "To Buy",
+      "price": 9000,
+      "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1",
+      "store": "Ethnic Elegance",
+      "notes": "Royal blue Anarkali suit with decorative details."
+    },
+    {
+      "id": "10",
+      "name": "Bridesmaid Party Gown",
+      "category": "Bridesmaid",
+      "ceremony": "Reception",
+      "shoppingStatus": "Purchased",
+      "price": 11000,
+      "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae",
+      "store": "Grace Boutique",
+      "notes": "Elegant blush pink gown for the reception."
+    },
+    {
+      "id": "11",
+      "name": "Classic Wedding Sherwani",
+      "category": "Groom",
+      "ceremony": "Wedding Ceremony",
+      "shoppingStatus": "To Buy",
+      "price": 25000,
+      "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10",
+      "store": "Classic Menswear",
+      "notes": "Cream sherwani with subtle embroidery."
+    },
+    {
+      "id": "12",
+      "name": "Engagement Suit",
+      "category": "Groom",
+      "ceremony": "Engagement",
+      "shoppingStatus": "Purchased",
+      "price": 18000,
+      "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22",
+      "store": "Gentleman Fashion",
+      "notes": "Navy blue tailored suit for the engagement."
+    },
+    {
+      "id": "13",
+      "name": "Reception Tuxedo",
+      "category": "Groom",
+      "ceremony": "Reception",
+      "shoppingStatus": "Ordered",
+      "price": 22000,
+      "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0",
+      "store": "Elite Menswear",
+      "notes": "Black tuxedo with a formal bow tie."
+    },
+    {
+      "id": "14",
+      "name": "Traditional Kerala Mundu Set",
+      "category": "Groom",
+      "ceremony": "Wedding Ceremony",
+      "shoppingStatus": "To Buy",
+      "price": 6500,
+      "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22",
+      "store": "Kerala Traditional Wear",
+      "notes": "Traditional white mundu and cream shirt."
+    },
+    {
+      "id": "15",
+      "name": "Haldi Kurta Set",
+      "category": "Groom",
+      "ceremony": "Haldi",
+      "shoppingStatus": "Purchased",
+      "price": 5500,
+      "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10",
+      "store": "Ethnic Menswear",
+      "notes": "Mustard yellow kurta set for the haldi ceremony."
+    },
+    {
+      "id": "16",
+      "name": "Groomsmen Matching Kurtas",
+      "category": "Groomsmen",
+      "ceremony": "Haldi",
+      "shoppingStatus": "Purchased",
+      "price": 3500,
+      "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22",
+      "store": "Brothers Ethnic Wear",
+      "notes": "Matching yellow kurtas for the groom's friends."
+    },
+    {
+      "id": "17",
+      "name": "Groomsmen Formal Suits",
+      "category": "Groomsmen",
+      "ceremony": "Wedding Ceremony",
+      "shoppingStatus": "To Buy",
+      "price": 9000,
+      "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0",
+      "store": "Gentleman Fashion",
+      "notes": "Coordinated formal suits in a neutral colour."
+    },
+    {
+      "id": "18",
+      "name": "Groomsmen Traditional Mundu",
+      "category": "Groomsmen",
+      "ceremony": "Wedding Ceremony",
+      "shoppingStatus": "Ordered",
+      "price": 2500,
+      "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10",
+      "store": "Kerala Traditional Wear",
+      "notes": "White mundu and matching shirts for the wedding."
+    },
+    {
+      "id": "19",
+      "name": "Groomsmen Reception Blazers",
+      "category": "Groomsmen",
+      "ceremony": "Reception",
+      "shoppingStatus": "To Buy",
+      "price": 7000,
+      "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22",
+      "store": "Urban Gentlemen",
+      "notes": "Matching blazers for the reception party."
+    },
+    {
+      "id": "20",
+      "name": "Groomsmen Engagement Outfits",
+      "category": "Groomsmen",
+      "ceremony": "Engagement",
+      "shoppingStatus": "Purchased",
+      "price": 5000,
+      "image": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0",
+      "store": "Modern Menswear",
+      "notes": "Coordinated smart-casual outfits for the engagement."
+    },
+    {
+      "id": "21",
+      "name": "Mother of the Bride Saree",
+      "category": "Family",
+      "ceremony": "Wedding Ceremony",
+      "shoppingStatus": "Purchased",
+      "price": 15000,
+      "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c",
+      "store": "Elegant Silks",
+      "notes": "Traditional silk saree with a rich gold border."
+    },
+    {
+      "id": "22",
+      "name": "Father of the Bride Suit",
+      "category": "Family",
+      "ceremony": "Wedding Ceremony",
+      "shoppingStatus": "To Buy",
+      "price": 12000,
+      "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22",
+      "store": "Classic Menswear",
+      "notes": "Elegant charcoal suit for the wedding."
+    },
+    {
+      "id": "23",
+      "name": "Family Engagement Outfits",
+      "category": "Family",
+      "ceremony": "Engagement",
+      "shoppingStatus": "Ordered",
+      "price": 8000,
+      "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c",
+      "store": "Family Fashion Studio",
+      "notes": "Coordinated festive outfits for close family members."
+    },
+    {
+      "id": "24",
+      "name": "Family Reception Attire",
+      "category": "Family",
+      "ceremony": "Reception",
+      "shoppingStatus": "To Buy",
+      "price": 10000,
+      "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae",
+      "store": "Celebration Boutique",
+      "notes": "Elegant festive clothing for the reception."
+    },
+    {
+      "id": "25",
+      "name": "Family Haldi Outfits",
+      "category": "Family",
+      "ceremony": "Haldi",
+      "shoppingStatus": "Purchased",
+      "price": 4500,
+      "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e1",
+      "store": "Festive Wear House",
+      "notes": "Yellow and cream outfits for the family haldi celebration."
+    }
+  ],
+  "decorations": [
+    {
+      "id": "1",
+      "name": "Royal Wedding Stage",
+      "category": "Stage",
+      "ceremony": "Wedding Ceremony",
+      "theme": "Royal Elegance",
+      "colorPalette": "Ivory, Gold, Blush Pink",
+      "estimatedCost": 80000,
+      "actualCost": 75000,
+      "vendor": "Royal Decor Studio",
+      "status": "Completed",
+      "notes": "Floral backdrop with gold accents and premium seating."
+    },
+    {
+      "id": "2",
+      "name": "Haldi Floral Setup",
+      "category": "Flowers",
+      "ceremony": "Haldi Ceremony",
+      "theme": "Fresh and Vibrant",
+      "colorPalette": "Yellow, White, Green",
+      "estimatedCost": 25000,
+      "actualCost": 20000,
+      "vendor": "Bloom Events",
+      "status": "Completed",
+      "notes": "Marigold decorations with traditional seating."
+    },
+    {
+      "id": "3",
+      "name": "Reception Lighting",
+      "category": "Lighting",
+      "ceremony": "Wedding Reception",
+      "theme": "Romantic Glow",
+      "colorPalette": "Warm White, Gold",
+      "estimatedCost": 35000,
+      "actualCost": 0,
+      "vendor": "Sparkle Lights",
+      "status": "In Progress",
+      "notes": "Warm lighting around the stage and reception hall."
+    },
+    {
+      "id": "4",
+      "name": "Garden Wedding Decor",
+      "category": "Outdoor",
+      "ceremony": "Wedding Ceremony",
+      "theme": "Garden Romance",
+      "colorPalette": "Green, White, Pink",
+      "estimatedCost": 60000,
+      "actualCost": 0,
+      "vendor": "Green Leaf Events",
+      "status": "Planned",
+      "notes": "Outdoor floral arches with natural greenery."
+    },
+    {
+      "id": "5",
+      "name": "Engagement Stage Decor",
+      "category": "Stage",
+      "ceremony": "Engagement",
+      "theme": "Modern Luxury",
+      "colorPalette": "Rose Gold, White",
+      "estimatedCost": 40000,
+      "actualCost": 38000,
+      "vendor": "Elegant Moments",
+      "status": "Completed",
+      "notes": "Elegant stage with artificial flowers and decorative panels."
+    },
+    {
+      "id": "6",
+      "name": "Traditional Mandap Decor",
+      "category": "Mandap",
+      "ceremony": "Wedding Ceremony",
+      "theme": "Traditional",
+      "colorPalette": "Red, Gold, Yellow",
+      "estimatedCost": 55000,
+      "actualCost": 0,
+      "vendor": "Sri Decorators",
+      "status": "Planned",
+      "notes": "Traditional mandap with floral garlands and brass lamps."
+    },
+    {
+      "id": "7",
+      "name": "Christian Wedding Altar",
+      "category": "Floral",
+      "ceremony": "Wedding Ceremony",
+      "theme": "Elegant White",
+      "colorPalette": "White, Green, Silver",
+      "estimatedCost": 45000,
+      "actualCost": 42000,
+      "vendor": "White Rose Weddings",
+      "status": "Completed",
+      "notes": "White floral arrangements with a decorated wedding arch."
+    },
+    {
+      "id": "8",
+      "name": "Nikah Ceremony Setup",
+      "category": "Stage",
+      "ceremony": "Nikah Ceremony",
+      "theme": "Classic Luxury",
+      "colorPalette": "Cream, Gold, Green",
+      "estimatedCost": 50000,
+      "actualCost": 0,
+      "vendor": "Golden Touch Decor",
+      "status": "Planned",
+      "notes": "Elegant seating with floral arrangements and golden accents."
+    },
+    {
+      "id": "9",
+      "name": "Wedding Entrance Decor",
+      "category": "Entrance",
+      "ceremony": "Wedding Ceremony",
+      "theme": "Grand Welcome",
+      "colorPalette": "Pink, White, Gold",
+      "estimatedCost": 20000,
+      "actualCost": 15000,
+      "vendor": "Welcome Decor Studio",
+      "status": "In Progress",
+      "notes": "Decorative entrance arch with flowers and welcome signage."
+    },
+    {
+      "id": "10",
+      "name": "Mehndi Celebration Decor",
+      "category": "Flowers",
+      "ceremony": "Mehndi Ceremony",
+      "theme": "Bohemian",
+      "colorPalette": "Orange, Pink, Yellow",
+      "estimatedCost": 30000,
+      "actualCost": 0,
+      "vendor": "Colorful Celebrations",
+      "status": "Planned",
+      "notes": "Colorful cushions, floral hangings, and vibrant seating."
+    },
+    {
+      "id": "11",
+      "name": "Stage Draping Decor",
+      "category": "Stage",
+      "ceremony": "Wedding Reception",
+      "theme": "Contemporary",
+      "colorPalette": "Blue, Silver, White",
+      "estimatedCost": 32000,
+      "actualCost": 0,
+      "vendor": "Dream Stage Decor",
+      "status": "Planned",
+      "notes": "Layered fabric drapes with elegant decorative lighting."
+    },
+    {
+      "id": "12",
+      "name": "Candlelight Wedding Decor",
+      "category": "Lighting",
+      "ceremony": "Wedding Ceremony",
+      "theme": "Romantic",
+      "colorPalette": "Ivory, Champagne, Gold",
+      "estimatedCost": 28000,
+      "actualCost": 26000,
+      "vendor": "Glow and Grace",
+      "status": "Completed",
+      "notes": "Warm candle-style LED lights and elegant table arrangements."
+    },
+    {
+      "id": "13",
+      "name": "Beach Wedding Decor",
+      "category": "Outdoor",
+      "ceremony": "Wedding Ceremony",
+      "theme": "Tropical",
+      "colorPalette": "Blue, White, Beige",
+      "estimatedCost": 70000,
+      "actualCost": 0,
+      "vendor": "Coastal Wedding Planners",
+      "status": "Planned",
+      "notes": "Beachside floral arch with natural and tropical elements."
+    },
+    {
+      "id": "14",
+      "name": "Sangeet Dance Floor",
+      "category": "Lighting",
+      "ceremony": "Sangeet Ceremony",
+      "theme": "Party Glam",
+      "colorPalette": "Purple, Blue, Pink",
+      "estimatedCost": 45000,
+      "actualCost": 30000,
+      "vendor": "Sparkle Lights",
+      "status": "In Progress",
+      "notes": "LED dance floor with colorful lights and a decorated backdrop."
+    },
+    {
+      "id": "15",
+      "name": "Wedding Table Centerpieces",
+      "category": "Table Decor",
+      "ceremony": "Wedding Reception",
+      "theme": "Minimalist Elegance",
+      "colorPalette": "White, Green, Gold",
+      "estimatedCost": 18000,
+      "actualCost": 0,
+      "vendor": "Petal Perfect Events",
+      "status": "Planned",
+      "notes": "Floral centerpieces with elegant table decorations."
+    }
+  ],
+  "foodMenus": [
+    {
+      "id": "1",
+      "ceremony": "Wedding Reception",
+      "menuName": "Reception Dinner",
+      "guestCount": 350,
+      "dishes": [
+        {
+          "id": "dish-1",
+          "name": "Paneer Butter Masala",
+          "category": "Main Course",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 180
+        },
+        {
+          "id": "dish-2",
+          "name": "Vegetable Biryani",
+          "category": "Main Course",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 150
+        },
+        {
+          "id": "dish-3",
+          "name": "Gulab Jamun",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 60
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "ceremony": "Engagement",
+      "menuName": "Engagement Special Menu",
+      "guestCount": 150,
+      "dishes": [
+        {
+          "id": "dish-4",
+          "name": "Chicken Biryani",
+          "category": "Main Course",
+          "dietaryType": "Non-Vegetarian",
+          "pricePerPerson": 220
+        },
+        {
+          "id": "dish-5",
+          "name": "Chicken 65",
+          "category": "Starters",
+          "dietaryType": "Non-Vegetarian",
+          "pricePerPerson": 120
+        },
+        {
+          "id": "dish-6",
+          "name": "Ice Cream",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 50
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "ceremony": "Haldi Ceremony",
+      "menuName": "Traditional Haldi Lunch",
+      "guestCount": 120,
+      "dishes": [
+        {
+          "id": "dish-7",
+          "name": "Vegetable Pulao",
+          "category": "Main Course",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 130
+        },
+        {
+          "id": "dish-8",
+          "name": "Gobi Manchurian",
+          "category": "Starters",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 90
+        },
+        {
+          "id": "dish-9",
+          "name": "Payasam",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 70
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "ceremony": "Mehndi Ceremony",
+      "menuName": "Mehndi Party Menu",
+      "guestCount": 100,
+      "dishes": [
+        {
+          "id": "dish-10",
+          "name": "Veg Spring Rolls",
+          "category": "Starters",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 100
+        },
+        {
+          "id": "dish-11",
+          "name": "Butter Naan",
+          "category": "Breads",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 40
+        },
+        {
+          "id": "dish-12",
+          "name": "Kadai Paneer",
+          "category": "Main Course",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 160
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "ceremony": "Wedding Ceremony",
+      "menuName": "Traditional Kerala Sadya",
+      "guestCount": 500,
+      "dishes": [
+        {
+          "id": "dish-13",
+          "name": "Kerala Matta Rice",
+          "category": "Main Course",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 50
+        },
+        {
+          "id": "dish-14",
+          "name": "Avial",
+          "category": "Side Dish",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 40
+        },
+        {
+          "id": "dish-15",
+          "name": "Parippu Payasam",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 60
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "ceremony": "Wedding Reception",
+      "menuName": "Premium Non-Veg Dinner",
+      "guestCount": 400,
+      "dishes": [
+        {
+          "id": "dish-16",
+          "name": "Chicken Mandi",
+          "category": "Main Course",
+          "dietaryType": "Non-Vegetarian",
+          "pricePerPerson": 300
+        },
+        {
+          "id": "dish-17",
+          "name": "Chicken Lollipop",
+          "category": "Starters",
+          "dietaryType": "Non-Vegetarian",
+          "pricePerPerson": 150
+        },
+        {
+          "id": "dish-18",
+          "name": "Caramel Pudding",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 80
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "ceremony": "Christian Wedding",
+      "menuName": "Christian Wedding Lunch",
+      "guestCount": 250,
+      "dishes": [
+        {
+          "id": "dish-19",
+          "name": "Chicken Roast",
+          "category": "Main Course",
+          "dietaryType": "Non-Vegetarian",
+          "pricePerPerson": 220
+        },
+        {
+          "id": "dish-20",
+          "name": "Appam",
+          "category": "Breads",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 30
+        },
+        {
+          "id": "dish-21",
+          "name": "Chicken Stew",
+          "category": "Side Dish",
+          "dietaryType": "Non-Vegetarian",
+          "pricePerPerson": 140
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "ceremony": "Nikah Ceremony",
+      "menuName": "Traditional Muslim Wedding Menu",
+      "guestCount": 300,
+      "dishes": [
+        {
+          "id": "dish-22",
+          "name": "Malabar Chicken Biryani",
+          "category": "Main Course",
+          "dietaryType": "Non-Vegetarian",
+          "pricePerPerson": 250
+        },
+        {
+          "id": "dish-23",
+          "name": "Chicken Samosa",
+          "category": "Starters",
+          "dietaryType": "Non-Vegetarian",
+          "pricePerPerson": 40
+        },
+        {
+          "id": "dish-24",
+          "name": "Chatti Pathiri",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 80
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "ceremony": "Sangeet Ceremony",
+      "menuName": "Sangeet Party Buffet",
+      "guestCount": 180,
+      "dishes": [
+        {
+          "id": "dish-25",
+          "name": "Hakka Noodles",
+          "category": "Main Course",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 120
+        },
+        {
+          "id": "dish-26",
+          "name": "Chilli Chicken",
+          "category": "Starters",
+          "dietaryType": "Non-Vegetarian",
+          "pricePerPerson": 140
+        },
+        {
+          "id": "dish-27",
+          "name": "Chocolate Brownie",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 90
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "ceremony": "Engagement",
+      "menuName": "Vegetarian Engagement Buffet",
+      "guestCount": 200,
+      "dishes": [
+        {
+          "id": "dish-28",
+          "name": "Masala Dosa",
+          "category": "Main Course",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 80
+        },
+        {
+          "id": "dish-29",
+          "name": "Medu Vada",
+          "category": "Starters",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 35
+        },
+        {
+          "id": "dish-30",
+          "name": "Fruit Salad",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 60
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "ceremony": "Wedding Reception",
+      "menuName": "Continental Dinner",
+      "guestCount": 220,
+      "dishes": [
+        {
+          "id": "dish-31",
+          "name": "White Sauce Pasta",
+          "category": "Main Course",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 180
+        },
+        {
+          "id": "dish-32",
+          "name": "Garlic Bread",
+          "category": "Starters",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 70
+        },
+        {
+          "id": "dish-33",
+          "name": "Chocolate Mousse",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 100
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "ceremony": "Haldi Ceremony",
+      "menuName": "Haldi Breakfast Menu",
+      "guestCount": 90,
+      "dishes": [
+        {
+          "id": "dish-34",
+          "name": "Idli",
+          "category": "Breakfast",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 25
+        },
+        {
+          "id": "dish-35",
+          "name": "Masala Dosa",
+          "category": "Breakfast",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 70
+        },
+        {
+          "id": "dish-36",
+          "name": "Kesari",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 40
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "ceremony": "Wedding Ceremony",
+      "menuName": "North Indian Wedding Menu",
+      "guestCount": 320,
+      "dishes": [
+        {
+          "id": "dish-37",
+          "name": "Dal Makhani",
+          "category": "Main Course",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 140
+        },
+        {
+          "id": "dish-38",
+          "name": "Shahi Paneer",
+          "category": "Main Course",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 180
+        },
+        {
+          "id": "dish-39",
+          "name": "Rasgulla",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 50
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "ceremony": "Wedding Reception",
+      "menuName": "Seafood Special Menu",
+      "guestCount": 280,
+      "dishes": [
+        {
+          "id": "dish-40",
+          "name": "Fish Fry",
+          "category": "Starters",
+          "dietaryType": "Non-Vegetarian",
+          "pricePerPerson": 160
+        },
+        {
+          "id": "dish-41",
+          "name": "Prawn Roast",
+          "category": "Main Course",
+          "dietaryType": "Non-Vegetarian",
+          "pricePerPerson": 220
+        },
+        {
+          "id": "dish-42",
+          "name": "Tender Coconut Pudding",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 80
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "ceremony": "Wedding Reception",
+      "menuName": "Kids-Friendly Wedding Menu",
+      "guestCount": 100,
+      "dishes": [
+        {
+          "id": "dish-43",
+          "name": "Mini Pizza",
+          "category": "Snacks",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 90
+        },
+        {
+          "id": "dish-44",
+          "name": "French Fries",
+          "category": "Snacks",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 50
+        },
+        {
+          "id": "dish-45",
+          "name": "Vanilla Ice Cream",
+          "category": "Desserts",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 50
+        }
+      ]
+    },
+    {
+      "ceremony": "Mehendi Ceremony",
+      "menuName": "ajidaidjoad",
+      "guestCount": 72,
+      "dishes": [
+        {
+          "name": "aijidoaijdaio",
+          "category": "Main Course",
+          "dietaryType": "Vegetarian",
+          "pricePerPerson": 231,
+          "id": "c405f55b-0ef9-4c59-81aa-404c6e036129"
+        }
+      ],
+      "notes": "dhduahduhad",
+      "id": "ABkn0jR"
+    }
+  ],
+  "favorites": [],
+  "inspirations": [
+    {
+      "id": "2",
+      "title": "Traditional Silk Saree",
+      "category": "Outfits",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScsrvcwOu4dtybQY-Cl43MfDXvG3NlgTgQS_W9RdDhSSm7R3X9nYdHdA1D3LHOtCeYnjmUNpLNYj6pci2sBY-fv5uodCQRr9hq9ggfPmSTlJ31llGyBfl78g",
+      "notes": "Beautiful silk saree for a traditional wedding.",
+      "isFavorite": true
+    },
+    {
+      "id": "3",
+      "title": "Groom Wedding Sherwani",
+      "category": "Outfits",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdEFA1tPaWfVMy-oIiYtyEMAFjfa-3e6ZOvO0vmIVJS5aa0LInapbn284&s=10",
+      "notes": "Classic sherwani with elegant embroidery.",
+      "isFavorite": true
+    },
+    {
+      "id": "4",
+      "title": "Reception Evening Gown",
+      "category": "Outfits",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUa892Wrgzfm4tQlL_wkJwsIU7F36xO3KaDg7HA443XWTXAVHgKkicKs&s=10",
+      "notes": "Stylish evening gown for a wedding reception.",
+      "isFavorite": false
+    },
+    {
+      "id": "5",
+      "title": "Traditional Bridal Makeup",
+      "category": "Makeup",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdEFA1tPaWfVMy-oIiYtyEMAFjfa-3e6ZOvO0vmIVJS5aa0LInapbn284&s=10",
+      "notes": "Traditional bridal makeup with a flawless finish.",
+      "isFavorite": false
+    },
+    {
+      "id": "6",
+      "title": "Natural Bridal Makeup",
+      "category": "Makeup",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScsrvcwOu4dtybQY-Cl43MfDXvG3NlgTgQS_W9RdDhSSm7R3X9nYdHdA1D3LHOtCeYnjmUNpLNYj6pci2sBY-fv5uodCQRr9hq9ggfPmSTlJ31llGyBfl78g",
+      "notes": "Soft, natural makeup for an elegant bridal look.",
+      "isFavorite": false
+    },
+    {
+      "id": "7",
+      "title": "Glamorous Reception Makeup",
+      "category": "Makeup",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUa892Wrgzfm4tQlL_wkJwsIU7F36xO3KaDg7HA443XWTXAVHgKkicKs&s=10",
+      "notes": "Glamorous makeup suitable for a reception party.",
+      "isFavorite": false
+    },
+    {
+      "id": "8",
+      "title": "Bridal Eye Makeup",
+      "category": "Makeup",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdEFA1tPaWfVMy-oIiYtyEMAFjfa-3e6ZOvO0vmIVJS5aa0LInapbn284&s=10",
+      "notes": "Beautiful eye makeup with defined eyeliner and blended shades.",
+      "isFavorite": false
+    },
+    {
+      "id": "9",
+      "title": "Floral Wedding Decoration",
+      "category": "Decoration",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUa892Wrgzfm4tQlL_wkJwsIU7F36xO3KaDg7HA443XWTXAVHgKkicKs&s=10",
+      "notes": "Pastel flowers with warm lighting and elegant arrangements.",
+      "isFavorite": false
+    },
+    {
+      "id": "10",
+      "title": "Wedding Stage Decoration",
+      "category": "Decoration",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScsrvcwOu4dtybQY-Cl43MfDXvG3NlgTgQS_W9RdDhSSm7R3X9nYdHdA1D3LHOtCeYnjmUNpLNYj6pci2sBY-fv5uodCQRr9hq9ggfPmSTlJ31llGyBfl78g",
+      "notes": "Beautiful wedding stage with floral backdrops.",
+      "isFavorite": false
+    },
+    {
+      "id": "11",
+      "title": "Outdoor Garden Decoration",
+      "category": "Decoration",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUa892Wrgzfm4tQlL_wkJwsIU7F36xO3KaDg7HA443XWTXAVHgKkicKs&s=10",
+      "notes": "Romantic outdoor wedding setup with greenery and flowers.",
+      "isFavorite": false
+    },
+    {
+      "id": "12",
+      "title": "Elegant Table Decoration",
+      "category": "Decoration",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScsrvcwOu4dtybQY-Cl43MfDXvG3NlgTgQS_W9RdDhSSm7R3X9nYdHdA1D3LHOtCeYnjmUNpLNYj6pci2sBY-fv5uodCQRr9hq9ggfPmSTlJ31llGyBfl78g",
+      "notes": "Elegant guest tables with flowers and coordinated tableware.",
+      "isFavorite": false
+    },
+    {
+      "id": "13",
+      "title": "Outdoor Wedding Photography",
+      "category": "Photography",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdEFA1tPaWfVMy-oIiYtyEMAFjfa-3e6ZOvO0vmIVJS5aa0LInapbn284&s=10",
+      "notes": "Natural-light photography capturing candid wedding moments.",
+      "isFavorite": false
+    },
+    {
+      "id": "14",
+      "title": "Traditional Wedding Photography",
+      "category": "Photography",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUa892Wrgzfm4tQlL_wkJwsIU7F36xO3KaDg7HA443XWTXAVHgKkicKs&s=10",
+      "notes": "Traditional wedding portraits and ceremony moments.",
+      "isFavorite": false
+    },
+    {
+      "id": "15",
+      "title": "Pre-Wedding Couple Shoot",
+      "category": "Photography",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScsrvcwOu4dtybQY-Cl43MfDXvG3NlgTgQS_W9RdDhSSm7R3X9nYdHdA1D3LHOtCeYnjmUNpLNYj6pci2sBY-fv5uodCQRr9hq9ggfPmSTlJ31llGyBfl78g",
+      "notes": "Romantic couple photography in a scenic location.",
+      "isFavorite": false
+    },
+    {
+      "id": "16",
+      "title": "Wedding Candid Photography",
+      "category": "Photography",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdEFA1tPaWfVMy-oIiYtyEMAFjfa-3e6ZOvO0vmIVJS5aa0LInapbn284&s=10",
+      "notes": "Candid photographs capturing genuine emotions and celebrations.",
+      "isFavorite": false
+    },
+    {
+      "id": "17",
+      "title": "Traditional Kerala Wedding Feast",
+      "category": "Food",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUa892Wrgzfm4tQlL_wkJwsIU7F36xO3KaDg7HA443XWTXAVHgKkicKs&s=10",
+      "notes": "Traditional Kerala sadya served on banana leaves.",
+      "isFavorite": false
+    },
+    {
+      "id": "18",
+      "title": "Wedding Buffet Menu",
+      "category": "Food",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScsrvcwOu4dtybQY-Cl43MfDXvG3NlgTgQS_W9RdDhSSm7R3X9nYdHdA1D3LHOtCeYnjmUNpLNYj6pci2sBY-fv5uodCQRr9hq9ggfPmSTlJ31llGyBfl78g",
+      "notes": "A variety of vegetarian and non-vegetarian dishes for guests.",
+      "isFavorite": false
+    },
+    {
+      "id": "19",
+      "title": "Wedding Dessert Counter",
+      "category": "Food",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUa892Wrgzfm4tQlL_wkJwsIU7F36xO3KaDg7HA443XWTXAVHgKkicKs&s=10",
+      "notes": "Dessert selection featuring cakes, pastries, and sweet treats.",
+      "isFavorite": false
+    },
+    {
+      "id": "20",
+      "title": "Wedding Cake",
+      "category": "Food",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdEFA1tPaWfVMy-oIiYtyEMAFjfa-3e6ZOvO0vmIVJS5aa0LInapbn284&s=10",
+      "notes": "Elegant celebration cake for the wedding reception.",
+      "isFavorite": false
+    }
+  ]
+}
